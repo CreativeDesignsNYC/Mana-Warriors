@@ -1,0 +1,5 @@
+{
+  "name": "Mana Warriors v2",
+  "description": "An old-school top-down arcade game inspired by Gauntlet, built with Three.js and React. Featuring melee combat, dashing, wave-based survival, and an upgrade system.",
+  "requestFramePermissions": []
+}
